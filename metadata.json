@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Challenger R/T 426 — 3D Studio \u0026 Mechanics",
+  "description": "1970 Dodge Challenger R/T modeled in Blender with interactive V8 drivetrain, Ackermann steering, double-wishbone suspension, driving physics, and mechanical cutaway.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

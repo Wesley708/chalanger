@@ -1,0 +1,15 @@
+9cad1ddce9e5a63143ba340c9520626b
+::res://::1796569730
+export_presets.cfg::TextFile::-1::1796569730::0::1::::<><><>0<>0<><>::
+::res://assets/::1796569094
+challenger_rt.glb::PackedScene::6323924540143185991::1796568922::1796569094::1::::<><><>0<>0<>21556fe473a7d6eb476ca08ae6684f83<>res://.godot/imported/challenger_rt.glb-bf2749e436d875f95b23de0ee431f18e.scn::
+::res://scenes/::1796569083
+main.tscn::PackedScene::-1::1796569083::0::1::::<><><>0<>0<><>::res://scripts/main.gd
+::res://scripts/::1796569094
+car_physics.gd::GDScript::1228932639780784427::1796570513::0::1::::PlayerCar<>Node3D<><>0<>0<><>::
+main.gd::GDScript::2483220762906704148::1796570820::0::1::::<>Node3D<><>0<>0<><>::
+npc_racer.gd::GDScript::3010220738356088002::1796569027::0::1::::NpcManager<>Node3D<><>0<>0<><>::
+race_hud.gd::GDScript::423111470641754983::1796569774::0::1::::RaceHud<>CanvasLayer<><>0<>0<><>::
+sound_synth.gd::GDScript::1045752040567308271::1796569027::0::1::::V8SoundSynth<>Node<><>0<>0<><>::
+track_data.gd::GDScript::3823235322911202219::1796569683::0::1::::TrackData<>RefCounted<><>0<>0<><>::
+world_builder.gd::GDScript::4992034057985215145::1796570645::0::1::::WorldBuilder<>RefCounted<><>0<>0<><>::
